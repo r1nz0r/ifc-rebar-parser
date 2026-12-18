@@ -14,3 +14,6 @@ __pycache__/
 *.[sS][tT][pP]
 *.[sS][tT][eE][pP]
 *.[sS][aA][tT]
+
+# This hand-made two-layer QA fixture has no project data.
+!examples/demo-field.json

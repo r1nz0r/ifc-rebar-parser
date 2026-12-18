@@ -1,0 +1,1228 @@
+{
+  "format_version": 1,
+  "frame": {
+    "name": "ifc_engineering",
+    "unit": "mm",
+    "axes": "XYZ relative to source representation context WCS",
+    "map_conversion_applied": false,
+    "context_bases": {
+      "3": {
+        "wcs_in_file_units": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "bars": [
+    {
+      "id": "demo-field-1",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 1,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              100,
+              0
+            ],
+            "b": [
+              3000,
+              100,
+              0
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-2",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 2,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              300,
+              0
+            ],
+            "b": [
+              3000,
+              300,
+              0
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-3",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 3,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              500,
+              0
+            ],
+            "b": [
+              3000,
+              500,
+              0
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-4",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 4,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              700,
+              0
+            ],
+            "b": [
+              3000,
+              700,
+              0
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-5",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 5,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              900,
+              0
+            ],
+            "b": [
+              3000,
+              900,
+              0
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-6",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 6,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1100,
+              0
+            ],
+            "b": [
+              2400,
+              1100,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2400
+      }
+    },
+    {
+      "id": "demo-field-7",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 7,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1300,
+              0
+            ],
+            "b": [
+              2400,
+              1300,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2400
+      }
+    },
+    {
+      "id": "demo-field-8",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 8,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1500,
+              0
+            ],
+            "b": [
+              2400,
+              1500,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2400
+      }
+    },
+    {
+      "id": "demo-field-9",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 9,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1700,
+              0
+            ],
+            "b": [
+              2400,
+              1700,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2400
+      }
+    },
+    {
+      "id": "demo-field-10",
+      "name": "ДЕМО-X-низ",
+      "frame_context": 3,
+      "source_step": 10,
+      "nominal_diameter_mm": 16,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1900,
+              0
+            ],
+            "b": [
+              2400,
+              1900,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2400
+      }
+    },
+    {
+      "id": "demo-field-11",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 11,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              125,
+              0,
+              0
+            ],
+            "b": [
+              125,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-12",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 12,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              375,
+              0,
+              0
+            ],
+            "b": [
+              375,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-13",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 13,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              625,
+              0,
+              0
+            ],
+            "b": [
+              625,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-14",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 14,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              875,
+              0,
+              0
+            ],
+            "b": [
+              875,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-15",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 15,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              1125,
+              0,
+              0
+            ],
+            "b": [
+              1125,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-16",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 16,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              1375,
+              0,
+              0
+            ],
+            "b": [
+              1375,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-17",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 17,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              1625,
+              0,
+              0
+            ],
+            "b": [
+              1625,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-18",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 18,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              1875,
+              0,
+              0
+            ],
+            "b": [
+              1875,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-19",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 19,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              2125,
+              0,
+              0
+            ],
+            "b": [
+              2125,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-20",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 20,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              2375,
+              0,
+              0
+            ],
+            "b": [
+              2375,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-21",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 21,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              2625,
+              0,
+              0
+            ],
+            "b": [
+              2625,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-22",
+      "name": "ДЕМО-Y-низ",
+      "frame_context": 3,
+      "source_step": 22,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              2875,
+              0,
+              0
+            ],
+            "b": [
+              2875,
+              2000,
+              0
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-23",
+      "name": "ДЕМО-X-верх",
+      "frame_context": 3,
+      "source_step": 23,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              125,
+              200
+            ],
+            "b": [
+              3000,
+              125,
+              200
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-24",
+      "name": "ДЕМО-X-верх",
+      "frame_context": 3,
+      "source_step": 24,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              375,
+              200
+            ],
+            "b": [
+              3000,
+              375,
+              200
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-25",
+      "name": "ДЕМО-X-верх",
+      "frame_context": 3,
+      "source_step": 25,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              625,
+              200
+            ],
+            "b": [
+              3000,
+              625,
+              200
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-26",
+      "name": "ДЕМО-X-верх",
+      "frame_context": 3,
+      "source_step": 26,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              875,
+              200
+            ],
+            "b": [
+              3000,
+              875,
+              200
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-27",
+      "name": "ДЕМО-X-верх",
+      "frame_context": 3,
+      "source_step": 27,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1125,
+              200
+            ],
+            "b": [
+              3000,
+              1125,
+              200
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-28",
+      "name": "ДЕМО-X-верх",
+      "frame_context": 3,
+      "source_step": 28,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1375,
+              200
+            ],
+            "b": [
+              3000,
+              1375,
+              200
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-29",
+      "name": "ДЕМО-X-верх",
+      "frame_context": 3,
+      "source_step": 29,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1625,
+              200
+            ],
+            "b": [
+              3000,
+              1625,
+              200
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-30",
+      "name": "ДЕМО-X-верх",
+      "frame_context": 3,
+      "source_step": 30,
+      "nominal_diameter_mm": 12,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              0,
+              1875,
+              200
+            ],
+            "b": [
+              3000,
+              1875,
+              200
+            ]
+          }
+        ],
+        "length_mm": 3000
+      }
+    },
+    {
+      "id": "demo-field-31",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 31,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              125,
+              0,
+              200
+            ],
+            "b": [
+              125,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-32",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 32,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              375,
+              0,
+              200
+            ],
+            "b": [
+              375,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-33",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 33,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              625,
+              0,
+              200
+            ],
+            "b": [
+              625,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-34",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 34,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              875,
+              0,
+              200
+            ],
+            "b": [
+              875,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-35",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 35,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              1125,
+              0,
+              200
+            ],
+            "b": [
+              1125,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-36",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 36,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              1375,
+              0,
+              200
+            ],
+            "b": [
+              1375,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-37",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 37,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              1625,
+              0,
+              200
+            ],
+            "b": [
+              1625,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-38",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 38,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              1875,
+              0,
+              200
+            ],
+            "b": [
+              1875,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-39",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 39,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              2125,
+              0,
+              200
+            ],
+            "b": [
+              2125,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-40",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 40,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              2375,
+              0,
+              200
+            ],
+            "b": [
+              2375,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-41",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 41,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              2625,
+              0,
+              200
+            ],
+            "b": [
+              2625,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    },
+    {
+      "id": "demo-field-42",
+      "name": "ДЕМО-Y-верх",
+      "frame_context": 3,
+      "source_step": 42,
+      "nominal_diameter_mm": 10,
+      "status": "complete",
+      "issues": [],
+      "axis": {
+        "kind": "exact",
+        "segments": [
+          {
+            "kind": "line",
+            "a": [
+              2875,
+              0,
+              200
+            ],
+            "b": [
+              2875,
+              2000,
+              200
+            ]
+          }
+        ],
+        "length_mm": 2000
+      }
+    }
+  ],
+  "unresolved_groups": [],
+  "diagnostics": [],
+  "summary": {
+    "bars": 42,
+    "bar_objects": 42,
+    "complete_bars": 42,
+    "partial_bars": 0,
+    "unresolved_groups": 0,
+    "unresolved_source_objects": 0,
+    "issues_by_code": {}
+  }
+}

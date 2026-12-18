@@ -73,6 +73,9 @@ class Window(W.QMainWindow):
         self.detail.setPlaceholderText("Выбери стержень в таблице: здесь появятся его параметры и XYZ.")
         self.canvas = AxisCanvas()
         self.open_btn = W.QPushButton("Открыть JSON…")
+        self.field_btn = W.QPushButton("Карта армирования…")
+        self.field_btn.setToolTip("Поле фактической площади арматуры в см²/м по одному слою JSON")
+        self.field_dialog = None
         self.export_sel = W.QPushButton("STEP: выбранные…")
         self.export_rows = W.QPushButton("STEP: по фильтру…")
         self.summary, self.count = W.QLabel("Откройте JSON выгрузки"), W.QLabel()
@@ -81,7 +84,7 @@ class Window(W.QMainWindow):
         self.shell.setChecked(True)
         self.worker_note = W.QLabel()
         self.statusBar().addWidget(self.worker_note)
-        for b in (self.export_rows, self.export_sel): b.setEnabled(False)
+        for b in (self.export_rows, self.export_sel, self.field_btn): b.setEnabled(False)
         left = W.QWidget(); ll = W.QVBoxLayout(left)
         ll.addWidget(W.QLabel("<b>Ведомость стержней</b>")); ll.addWidget(self.name)
         f = W.QFormLayout(); f.addRow("Диаметр", self.dia); f.addRow("Контекст IFC", self.ctx)
@@ -97,7 +100,7 @@ class Window(W.QMainWindow):
         central = W.QWidget(); layout = W.QVBoxLayout(central); top = W.QHBoxLayout()
         for w in (self.open_btn, self.summary): top.addWidget(w)
         top.addStretch()
-        for w in (self.export_sel, self.export_rows): top.addWidget(w)
+        for w in (self.field_btn, self.export_sel, self.export_rows): top.addWidget(w)
         layout.addLayout(top); layout.addWidget(split); self.setCentralWidget(central)
         self.timer = C.QTimer(self); self.timer.setInterval(140); self.timer.setSingleShot(True)
         self.timer.timeout.connect(self.filter)
@@ -106,8 +109,23 @@ class Window(W.QMainWindow):
         self.table.selectionModel().selectionChanged.connect(self.update_selection)
         self.shell.toggled.connect(self.update_selection)
         self.open_btn.clicked.connect(self.browse)
+        self.field_btn.clicked.connect(self.open_field)
         self.export_sel.clicked.connect(lambda: self.ask_export(self.selected()))
         self.export_rows.clicked.connect(lambda: self.ask_export(self.model.rows[:]))
+
+    def open_field(self):
+        if self.job is not None or not self.bars: return
+        from rebar_field_dialog import FieldDialog
+        if self.field_dialog is not None:
+            self.field_dialog.raise_()
+            return
+        self.field_dialog = FieldDialog(self.doc, self.ctx.currentData(), self.path, Job, self)
+        dlg = self.field_dialog
+        def closed(*_):
+            self.field_dialog = None
+            dlg.deleteLater()
+        dlg.finished.connect(closed)
+        dlg.open()
 
     def _view(self, elev, azim):
         self.canvas.ax.view_init(elev=elev, azim=azim); self.canvas.draw_idle()
@@ -120,7 +138,7 @@ class Window(W.QMainWindow):
         if self.job is not None: return
         self.job = Job(func, self)
         self.worker_note.setText(text); self.open_btn.setEnabled(False)
-        self.export_rows.setEnabled(False); self.export_sel.setEnabled(False)
+        self.export_rows.setEnabled(False); self.export_sel.setEnabled(False); self.field_btn.setEnabled(False)
         def finish():
             job, self.job = self.job, None
             self.open_btn.setEnabled(True); self.worker_note.clear()
@@ -169,6 +187,7 @@ class Window(W.QMainWindow):
         return sorted(self.model.rows[idx.row()] for idx in self.table.selectionModel().selectedRows())
 
     def enable_exports(self):
+        self.field_btn.setEnabled(self.job is None and bool(self.bars) and self.ctx.currentData() is not None)
         self.export_sel.setEnabled(self.job is None and bool(self.selected()))
         self.export_rows.setEnabled(self.job is None and bool(self.model.rows))
 
