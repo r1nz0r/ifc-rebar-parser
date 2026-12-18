@@ -9,3 +9,8 @@ __pycache__/
 *.part
 *.log
 !examples/demo.ifc
+
+# Local CAD exports may contain project geometry.
+*.[sS][tT][pP]
+*.[sS][tT][eE][pP]
+*.[sS][aA][tT]
