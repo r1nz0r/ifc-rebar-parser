@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.ifc
+*.ifcxml
+*.ifczip
+*.ifcZIP
+*.json
+*.part
+*.log
+!examples/demo.ifc
